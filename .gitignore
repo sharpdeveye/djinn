@@ -1,0 +1,31 @@
+# Binary
+djinn
+/djinn
+cmd/djinn/djinn
+
+# Config (contains secrets)
+*.enc
+config.json
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Build
+/dist/
+/build/
+
+# Temp
+*.tmp
+*.log
+
+# Go
+vendor/
